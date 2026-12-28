@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f3">
+  <title>A little Letter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="heart-field" id="heartField" aria-hidden="true"></div>
+  <main class="page">
+    <div class="music-controls"><button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">♫ Musik: OFF</button><label class="volume-control" for="musicVolume">Volume <input id="musicVolume" type="range" min="0" max="1" step="0.01" value="0.65"></label></div>
+    <audio id="bgMusic" src="music.mp3" preload="auto" loop></audio>
+    <div class="hint" id="hint">Buka amplopnya, buat kamu</div>
+
+    <section class="envelope-stage" id="envelopeStage">
+      <button class="envelope" id="openEnvelope" aria-label="Buka amplop">
+        <span class="env-flap"></span>
+        <span class="env-letter">♡</span>
+        <span class="env-front"></span>
+      </button>
+      <p class="tap-note">ketuk amplopnya ya!</p>
+    </section>
+
+    <section class="paper" id="letterCard">
+      <div class="paper-icon">💌</div>
+      <div class="paper-tag">Dari hati kecilku</div>
+      <div class="letter-pages">
+        <article class="letter-page active">
+          <h1>Hai, epaa ₍^. .^₎Ⳋ</h1>
+          <p>Aku minta maaf sama kamu untuk apa yang udah terjadi sebelumnya dan aku berterimakasih sama kamu masih merespon aku</p>
+          <p>Ada yang mau aku sampaikan di slide selanjutnya >.<.</p>
+        </article>
+        <article class="letter-page">
+          <h1>Sebelum tahun ini berakhir aku mau bilang...</h1>
+          <p>Meski kita kenalnya udah lumayan lama, tapi baru kemarin pas kita jalan bareng aku merasa deket banget sama kamu sebagai teman. Entah kenapa, ngobrol sama kamu selalu jadi hal sederhana yang bisa bikin aku kangen dan lebih baik.</p>
+          <p>Aku suka cara kamu cerita dan cara kamu tertawa.</p>
+        </article>
+        <article class="letter-page">
+          <h1>Terima kasih.</h1>
+          <p>Terima kasih sudah hadir dan membuat hari-hari biasa terasa sedikit lebih baik.</p>
+          <p>Aku nggak tahu ke depannya akan seperti apa, tapi aku ingin mengenalmu lebih jauh.</p>
+        </article>
+        <article class="letter-page">
+          <h1>Satu pertanyaan...</h1>
+          <p>Ada sesuatu yang ingin aku tanyakan langsung ke kamu.</p>
+          <p>Siap? Jangan salting dulu, ya.</p>
+        </article>
+      </div>
+      <div class="paper-bottom">
+        <span class="page-count" id="pageCount">1 / 4</span>
+        <button class="primary" id="nextPage">Lanjut ya <span>ᨳଓ</span></button>
+      </div>
+    </section>
+
+    <section class="paper question-card" id="questionCard">
+      <div class="emoji">(╥ ᴗ ╥)</div>
+      <div class="question-title">Will you be my bestfriend?</div>
+      <p class="question-sub">aku tunggu jawaban kamu</p>
+      <div class="answer-area">
+        <button class="primary answer-yes" id="answerYes">Iya, mau!</button>
+        <button class="secondary" id="answerNo">Engga</button>
+      </div>
+      <p class="tiny-footer">jangan pilih yang "engga" yaa</p>
+    </section>
+
+    <section class="paper yay-card" id="yayCard">
+      <div class="emoji">ꉂ(˵˃ ᗜ ˂˵)</div>
+      <h1>yattaaa! </h1>
+      <p class="yay-caption">Makasih masih mau merespon aku</p>
+      <p class="yay-caption2">A Little Memory</p>
+      <div class="photo-frame">
+        <img src="image.png" alt="Foto kenangan kita" onerror="this.hidden=true; this.nextElementSibling.hidden=false">
+      </div>
+      <p class="end-note">semoga u suka ya xixixi</p>
+      <p class="end-note">jangan asing ya</p>
+      <button class="secondary restart" id="restart">Ulangi dari awal ↻</button>
+    </section>
+    <footer>dibuat dengan sedikit keberanian dan gemeter</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
